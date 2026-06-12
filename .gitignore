@@ -1,0 +1,13 @@
+.DS_Store
+*.Rhistory
+*.RData
+*.Rproj.user/
+
+# Runtime/cache artifacts
+*.log
+*.aux
+*.out
+*.synctex.gz
+
+# Temporary archives
+*.zip
